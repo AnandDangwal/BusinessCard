@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyBusinessCard</string>
+    <string name="email_id">addyclinton911@cool.com</string>
+    <string name="phone_number">+91-9087654321</string>
+    <string name="social_media_handle">addyclintion@Instagram</string>
+    <string name="name">Addy Clinton</string>
+    <string name="title">Android Developer Extraordinate</string>
+</resources>
